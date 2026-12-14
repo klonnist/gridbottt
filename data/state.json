@@ -4,10 +4,10 @@
     "initial_balance_usd": 10000.0,
     "leverage": 3,
     "next_trade_id": 269,
-    "last_run_at": "2026-12-14T02:03:47.472462+00:00",
-    "total_equity": 2599.683381963372,
+    "last_run_at": "2026-12-14T17:16:24.274927+00:00",
+    "total_equity": 2440.5919121551997,
     "total_realized_pnl": 3202.57450311052,
-    "total_unrealized_pnl": -10602.891121147148
+    "total_unrealized_pnl": -10761.98259095532
   },
   "coins": {
     "BTC": {
@@ -173,15 +173,15 @@
           }
         }
       ],
-      "last_price": 47150.0,
+      "last_price": 46635.4,
       "realized_pnl": 217.05404110605457,
       "trades_count": 31,
       "wins": 31,
       "losses": 0,
       "grid_initialized_at": 1789553509,
-      "unrealized_pnl": -1476.306269598116,
+      "unrealized_pnl": -1501.1215992622685,
       "balance": 1467.0540411060547,
-      "equity": -9.25222849206125
+      "equity": -34.06755815621386
     },
     "ETH": {
       "inst_id": "ETH-USDT-SWAP",
@@ -346,15 +346,15 @@
           }
         }
       ],
-      "last_price": 1458.0,
+      "last_price": 1443.72,
       "realized_pnl": 236.98118843136226,
       "trades_count": 28,
       "wins": 28,
       "losses": 0,
       "grid_initialized_at": 1789553510,
-      "unrealized_pnl": -1546.1812922559532,
+      "unrealized_pnl": -1567.7660186939402,
       "balance": 1486.9811884313622,
-      "equity": -59.200103824591
+      "equity": -80.784830262578
     },
     "XRP": {
       "inst_id": "XRP-USDT-SWAP",
@@ -519,15 +519,15 @@
           }
         }
       ],
-      "last_price": 0.7801,
+      "last_price": 0.7643,
       "realized_pnl": 414.33620087178593,
       "trades_count": 42,
       "wins": 42,
       "losses": 0,
       "grid_initialized_at": 1789553511,
-      "unrealized_pnl": -1593.6501847250092,
+      "unrealized_pnl": -1637.3244919693939,
       "balance": 1664.3362008717859,
-      "equity": 70.68601614677664
+      "equity": 27.011708902392
     },
     "AVAX": {
       "inst_id": "AVAX-USDT-SWAP",
@@ -692,15 +692,15 @@
           }
         }
       ],
-      "last_price": 5.692,
+      "last_price": 5.685,
       "realized_pnl": 259.0339350088587,
       "trades_count": 30,
       "wins": 30,
       "losses": 0,
       "grid_initialized_at": 1789553512,
-      "unrealized_pnl": -917.6247591350586,
+      "unrealized_pnl": -921.1080034579779,
       "balance": 1509.0339350088586,
-      "equity": 591.4091758738
+      "equity": 587.9259315508807
     },
     "SOL": {
       "inst_id": "SOL-USDT-SWAP",
@@ -865,15 +865,15 @@
           }
         }
       ],
-      "last_price": 56.87,
+      "last_price": 56.88,
       "realized_pnl": 261.5315168088825,
       "trades_count": 33,
       "wins": 33,
       "losses": 0,
       "grid_initialized_at": 1789553513,
-      "unrealized_pnl": -1623.572203010959,
+      "unrealized_pnl": -1623.1982927248694,
       "balance": 1511.5315168088825,
-      "equity": -112.04068620207636
+      "equity": -111.66677591598682
     },
     "DOT": {
       "inst_id": "DOT-USDT-SWAP",
@@ -1038,15 +1038,15 @@
           }
         }
       ],
-      "last_price": 0.5565,
+      "last_price": 0.548,
       "realized_pnl": 584.1383241925472,
       "trades_count": 31,
       "wins": 31,
       "losses": 0,
       "grid_initialized_at": 1789553514,
-      "unrealized_pnl": -1703.4078382849593,
+      "unrealized_pnl": -1734.6675568376595,
       "balance": 1834.1383241925473,
-      "equity": 130.730485907588
+      "equity": 99.47076735488781
     },
     "NEAR": {
       "inst_id": "NEAR-USDT-SWAP",
@@ -1211,15 +1211,15 @@
           }
         }
       ],
-      "last_price": 2.494,
+      "last_price": 2.414,
       "realized_pnl": 153.720369044542,
       "trades_count": 10,
       "wins": 10,
       "losses": 0,
       "grid_initialized_at": 1789553515,
-      "unrealized_pnl": -55.72947608785101,
+      "unrealized_pnl": -77.99958110508115,
       "balance": 1403.720369044542,
-      "equity": 1347.990892956691
+      "equity": 1325.7207879394607
     },
     "ETHFI": {
       "inst_id": "ETHFI-USDT-SWAP",
@@ -1384,15 +1384,15 @@
           }
         }
       ],
-      "last_price": 0.3501,
+      "last_price": 0.348,
       "realized_pnl": 1075.7789276464866,
       "trades_count": 63,
       "wins": 63,
       "losses": 0,
       "grid_initialized_at": 1789553515,
-      "unrealized_pnl": -1686.4190980492415,
+      "unrealized_pnl": -1698.7970469041304,
       "balance": 2325.7789276464864,
-      "equity": 639.3598295972449
+      "equity": 626.981880742356
     }
   }
 }
