@@ -3495,5 +3495,18 @@
     "reason": "grid_round_trip",
     "id": 269,
     "balance_after": 1420.4468553320444
+  },
+  {
+    "coin": "NEAR",
+    "side": "long",
+    "entry_price": 2.1882900000000003,
+    "exit_price": 2.300975,
+    "qty": 171.3666835748461,
+    "pnl": 19.31045473863152,
+    "opened_at": "2026-12-16T17:35:50.608675+00:00",
+    "closed_at": "2026-12-17T10:31:13.388613+00:00",
+    "reason": "grid_round_trip",
+    "id": 270,
+    "balance_after": 1439.7573100706759
   }
 ]
