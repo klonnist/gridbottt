@@ -3,11 +3,11 @@
     "started_at": "2026-09-16T10:11:49.138052+00:00",
     "initial_balance_usd": 10000.0,
     "leverage": 3,
-    "next_trade_id": 276,
-    "last_run_at": "2026-12-29T19:07:02.127387+00:00",
-    "total_equity": 2290.0764458960984,
-    "total_realized_pnl": 3332.5176455806836,
-    "total_unrealized_pnl": -11042.441199684585
+    "next_trade_id": 277,
+    "last_run_at": "2026-12-30T00:31:23.534931+00:00",
+    "total_equity": 2362.7833654987244,
+    "total_realized_pnl": 3351.828100319315,
+    "total_unrealized_pnl": -10989.04473482059
   },
   "coins": {
     "BTC": {
@@ -173,15 +173,15 @@
           }
         }
       ],
-      "last_price": 47930.0,
+      "last_price": 48090.6,
       "realized_pnl": 217.05404110605457,
       "trades_count": 31,
       "wins": 31,
       "losses": 0,
       "grid_initialized_at": 1789553509,
-      "unrealized_pnl": -1438.692672361351,
+      "unrealized_pnl": -1430.948129135422,
       "balance": 1467.0540411060547,
-      "equity": 28.361368744703668
+      "equity": 36.10591197063263
     },
     "ETH": {
       "inst_id": "ETH-USDT-SWAP",
@@ -346,15 +346,15 @@
           }
         }
       ],
-      "last_price": 1531.5,
+      "last_price": 1540.5,
       "realized_pnl": 236.98118843136226,
       "trades_count": 28,
       "wins": 28,
       "losses": 0,
       "grid_initialized_at": 1789553510,
-      "unrealized_pnl": -1435.0834355898437,
+      "unrealized_pnl": -1421.4796164062388,
       "balance": 1486.9811884313622,
-      "equity": 51.89775284151847
+      "equity": 65.50157202512332
     },
     "XRP": {
       "inst_id": "XRP-USDT-SWAP",
@@ -519,15 +519,15 @@
           }
         }
       ],
-      "last_price": 0.7463,
+      "last_price": 0.7504,
       "realized_pnl": 414.33620087178593,
       "trades_count": 42,
       "wins": 42,
       "losses": 0,
       "grid_initialized_at": 1789553511,
-      "unrealized_pnl": -1687.0800318680606,
+      "unrealized_pnl": -1675.7468255578087,
       "balance": 1664.3362008717859,
-      "equity": -22.74383099627471
+      "equity": -11.410624686022857
     },
     "AVAX": {
       "inst_id": "AVAX-USDT-SWAP",
@@ -692,15 +692,15 @@
           }
         }
       ],
-      "last_price": 5.508,
+      "last_price": 5.498,
       "realized_pnl": 259.0339350088587,
       "trades_count": 30,
       "wins": 30,
       "losses": 0,
       "grid_initialized_at": 1789553512,
-      "unrealized_pnl": -1009.1843241946423,
+      "unrealized_pnl": -1014.1603875130977,
       "balance": 1509.0339350088586,
-      "equity": 499.84961081421636
+      "equity": 494.87354749576093
     },
     "SOL": {
       "inst_id": "SOL-USDT-SWAP",
@@ -865,15 +865,15 @@
           }
         }
       ],
-      "last_price": 59.07,
+      "last_price": 59.44,
       "realized_pnl": 261.5315168088825,
       "trades_count": 33,
       "wins": 33,
       "losses": 0,
       "grid_initialized_at": 1789553513,
-      "unrealized_pnl": -1541.311940071344,
+      "unrealized_pnl": -1527.477259486045,
       "balance": 1511.5315168088825,
-      "equity": -29.780423262461454
+      "equity": -15.94574267716257
     },
     "DOT": {
       "inst_id": "DOT-USDT-SWAP",
@@ -1038,15 +1038,15 @@
           }
         }
       ],
-      "last_price": 0.5169,
+      "last_price": 0.5191,
       "realized_pnl": 584.1383241925472,
       "trades_count": 31,
       "wins": 31,
       "losses": 0,
       "grid_initialized_at": 1789553514,
-      "unrealized_pnl": -1849.0413506010698,
+      "unrealized_pnl": -1840.9505999168414,
       "balance": 1834.1383241925473,
-      "equity": -14.903026408522464
+      "equity": -6.812275724294068
     },
     "NEAR": {
       "inst_id": "NEAR-USDT-SWAP",
@@ -1128,16 +1128,16 @@
         },
         {
           "long": {
-            "status": "filled",
-            "entry_price": 2.1882900000000003,
-            "qty": 171.3666835748461,
-            "opened_at": "2026-12-21T23:43:01.990837+00:00"
-          },
-          "short": {
             "status": "empty",
             "entry_price": null,
             "qty": null,
             "opened_at": null
+          },
+          "short": {
+            "status": "filled",
+            "entry_price": 2.300975,
+            "qty": 162.97439129064853,
+            "opened_at": "2026-12-30T00:31:23.534931+00:00"
           }
         },
         {
@@ -1211,15 +1211,15 @@
           }
         }
       ],
-      "last_price": 2.277,
-      "realized_pnl": 283.66351151470593,
-      "trades_count": 17,
-      "wins": 17,
+      "last_price": 2.345,
+      "realized_pnl": 302.97396625333744,
+      "trades_count": 18,
+      "wins": 18,
       "losses": 0,
       "grid_initialized_at": 1789553515,
-      "unrealized_pnl": -214.67452321327525,
-      "balance": 1533.663511514706,
-      "equity": 1318.9889883014307
+      "unrealized_pnl": -210.31956888419202,
+      "balance": 1552.9739662533375,
+      "equity": 1342.6543973691455
     },
     "ETHFI": {
       "inst_id": "ETHFI-USDT-SWAP",
@@ -1384,15 +1384,15 @@
           }
         }
       ],
-      "last_price": 0.3194,
+      "last_price": 0.3193,
       "realized_pnl": 1075.7789276464866,
       "trades_count": 63,
       "wins": 63,
       "losses": 0,
       "grid_initialized_at": 1789553515,
-      "unrealized_pnl": -1867.3729217849977,
+      "unrealized_pnl": -1867.9623479209454,
       "balance": 2325.7789276464864,
-      "equity": 458.40600586148867
+      "equity": 457.81657972554103
     }
   }
 }
